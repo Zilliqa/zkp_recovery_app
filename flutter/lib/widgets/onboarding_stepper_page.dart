@@ -209,8 +209,12 @@ class _OnboardingStepperPageState extends State<OnboardingStepperPage> {
       ),
     ),
     Step(
-      title: const Text('Details of your Legacy Account and designated EVM Account'),
-      subtitle: const Text('Seed phrase and your designated EVM account'),
+      title: const Text(
+        'Details of your Legacy Account and your Ethereum address',
+      ),
+      subtitle: const Text(
+        'Seed phrase and the Ethereum address that receives your ZIL',
+      ),
       state: _stepState(_stepInput),
       isActive: _currentStep >= _stepInput,
       content: Align(
