@@ -1,6 +1,6 @@
 import 'package:bip39_mnemonic/bip39_mnemonic.dart';
 import 'package:eip55/eip55.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:zkp_recovery_app/models/download_status.dart';
 
 class InputStepContent extends StatelessWidget {

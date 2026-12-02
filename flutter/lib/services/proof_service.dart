@@ -113,7 +113,7 @@ class ProofService {
       'expectedAddr': [BigInt.parse(bytesToHex(zilAddress)).toString()],
       'newAddr': [BigInt.parse(bytesToHex(evmAddress)).toString()],
       'domain': [
-        (kDebugMode) ? '33101' : '32769',
+        (kDebugMode) ? '11155111' : '1',
       ], // Hard-coded domain separator
     };
 
