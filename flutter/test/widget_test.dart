@@ -5,7 +5,7 @@
 // gestures. You can also use WidgetTester to find child widgets in the widget
 // tree, read text, and verify that the values of widget properties are correct.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:zkp_recovery_app/main.dart';
@@ -17,7 +17,7 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(
-      find.widgetWithText(Card, 'Legacy Account Migration'),
+      find.widgetWithText(Card, 'Legacy Account Migration Notice'),
       findsAtLeastNWidgets(1),
     );
     // Verify that our counter starts at 0.

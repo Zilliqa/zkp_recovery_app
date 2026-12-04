@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ChecklistItemData {
   final String title;
@@ -15,9 +15,9 @@ const List<ChecklistItemData> prepChecklistItems = [
         'Have your mnemonic-seed ready to type in - you will need it in a later step.',
   ),
   ChecklistItemData(
-    title: 'New designated EVM Account',
+    title: 'Your Ethereum address',
     subtitle:
-        'Have your designated EVM Account ready - this EVM-only account will be the destination for your funds.',
+        'Have an Ethereum address ready whose private key you control: it receives your \$ZIL. Not an exchange deposit address, and not a smart-contract wallet such as a Safe.',
   ),
   ChecklistItemData(
     title: 'Agree to terms of use of Migration App',

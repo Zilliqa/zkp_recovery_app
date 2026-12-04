@@ -28,8 +28,8 @@ void main() {
               .ledger, // substitute an actual enum value used in your project
         ),
         throwsA(
-          isA<Exception>().having(
-            (e) => e.toString(),
+          isA<UnsupportedError>().having(
+            (e) => e.message,
             'message',
             contains('EVM == ZIL is not allowed'),
           ),
