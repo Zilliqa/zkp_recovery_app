@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class InfoCardData {
   final IconData icon;
@@ -18,7 +18,7 @@ const List<InfoCardData> welcomeInfoCards = [
     icon: Icons.info_outline,
     title: 'How this Migration App works',
     body:
-        'This app generates a zero-knowledge proof that links your Legacy Account to your new EVM-only account.',
+        'This app generates a zero-knowledge proof that links your Legacy Account to an Ethereum address you control.',
   ),
   InfoCardData(
     icon: Icons.security,
@@ -34,15 +34,15 @@ const List<InfoCardData> welcomeInfoCards = [
   ),
   InfoCardData(
     icon: Icons.savings,
-    title: 'Lodge your \$ZILs with the Escrow Contract',
+    title: 'Your \$ZIL is already recorded',
     body:
-        'Send ALL AND NOT PART OF your \$ZILs in your Legacy Account to the Escrow Contract. All other transfers are permanently blocked.',
+        'Your Legacy Account\'s \$ZIL at the hard fork is recorded in the migration list. It includes the account\'s balance and what the Zilliqa 2 escrow holds for it: ZIL you already lodged there and your Zilliqa 1 staking payout (stake, pending withdrawals, unclaimed rewards and validator commissions). You do not need to send anything.',
   ),
   InfoCardData(
     icon: Icons.upload_file,
-    title: 'Claim your \$ZILs from the Escrow Contract',
+    title: 'Claim your \$ZIL on Ethereum',
     body:
-        'Copy the zero-knowledge proof calldata and submit it to the Escrow contract to claim your \$ZILs that you had lodged with the Escrow Contract.',
+        'Copy the zero-knowledge proof calldata and paste it into the official claim page, which submits your claim on Ethereum. The claim may take up to 24-hrs to complete.',
   ),
 ];
 

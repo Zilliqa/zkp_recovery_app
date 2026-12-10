@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:mopro_flutter_bindings/src/rust/frb_generated.dart';
 
 import 'package:zkp_recovery_app/widgets/landing_page.dart';

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 import 'package:zkp_recovery_app/widgets/onboarding_stepper_page.dart';
@@ -20,16 +20,12 @@ class _LandingPageState extends State<LandingPage> {
   @override
   Widget build(BuildContext context) {
     final paragraphs = [
-      "This Notice is issued by Zilliqa in relation to the Zero Knowledge Migration App to facilitate migration of \$ZILs held in a non-EVM Schnorr-based legacy accounts (\"Legacy Account\") to EVM based accounts (\"EVM Account\"). This Notice is applicable to you if you hold \$ZILs in a Legacy Account and you must read this Notice carefully before proceeding to use the Migration App to move your \$ZIL from your Legacy Account to a EVM Account designated (\"Designated EVM Account\") by you.",
-      "The older non-EVM side of Zilliqa is retired. This impacts all Legacy Accounts and transactions. The current EVM side of Zilliqa is the only way of using the network, going forward. As a result, if your \$ZILs are being held in a Legacy Account, you will no longer be able to access them.",
-      "In order to regain access to your \$ZILs that are in your Legacy Account, you MUST move ALL AND NOT PART OF your \$ZILs from your Legacy Acount over to your designated EVM account via the Escrow Contract - a Smart Contract that exists on the EVM side of the chain, but can receive your \$ZILs from the non-EVM side of the chain.",
-      "If you ever used staking in ZQ1 and you haven't unstaked - your funds from ZQ1 staking contract will be moved to the escrow contract automatically.",
-      "To initiate the move of your \$ZILs from your Legacy Account to your designated EVM Account, you MUST send ALL AND NOT PART OF your \$ZILs from your Legacy Account to the Escrow Contract to lodge your \$ZILs with the Escrow Contract which will be recorded against your Legacy Account address. Thereafter, you can claim your \$ZILs from the Escrow Contract to your designated EVM Account by submitting to the Escrow Contract, the calldata associated with a zero-knowledge proof that you create using this Migration App.",
-      "The zero-knowledge proof constitutes proof of your ownership of your Legacy Account by demonstrating your possession of the mnemonic-seed to your Legacy Account without exposing that mnemonic-seed, and binds the mnemonic-seed to both your Legacy Account and your designated EVM Account.",
-      "Following your submission of that zero-knowledge proof calldata to and confirmation of that calldata with the Escrow Contract, the Escrow Contract will initiate the release of your \$ZILs that you had lodged with the Escrow Contract to your designated EVM account.",
-      "⚠ IMPORTANT ⚠ DO NOT SEND ZRC-2 TOKENS.",
-      "Send ONLY \$ZILs from your Legacy Account to the Escrow Contract.",
-      "You MUST NOT send any ZRC-2 tokens (e.g. \$gZIL or \$XSGD) to the Escrow Contract, or to any other contract or address. Such transfers are blocked, and they are not needed. The ZRC-2 token balances in your Legacy Account were recorded automatically at the network upgrade. To receive them in your designated EVM Account, submit your zero-knowledge proof calldata through the Google form provided in this Migration App. You do not need to send any tokens.",
+      "This Notice is issued by Zilliqa in relation to the Zero Knowledge Migration App, which lets holders of \$ZIL in a non-EVM Schnorr-based legacy account (\"Legacy Account\") claim that \$ZIL on Ethereum mainnet, where ZIL is now an ERC-20 token. It applies to you if your Legacy Account held \$ZIL at the Zilliqa 2 hard fork (block 42,940,800). Read it carefully before you use the Migration App.",
+      "Zilliqa 2 was frozen at block 42,940,800. The \$ZIL of every account at that block, including staked ZIL and pending withdrawals, is recorded in a public migration list and reserved for its owner in the claim contract on Ethereum. Only \$ZIL is migrated. ZRC-2 tokens (e.g. \$gZIL or \$XSGD) are not.",
+      "You do not need to send any \$ZIL. Your Legacy Account's \$ZIL is already in the migration list, including any Zilliqa 1 staking payout it received.",
+      "The Migration App creates, on your device, a zero-knowledge proof that you hold the seed phrase of your Legacy Account. The proof names the Ethereum address that receives your \$ZIL and is valid only on Ethereum L1.",
+      "The zero-knowledge proof shows that you own your Legacy Account by demonstrating that you have its seed phrase, without revealing the seed phrase. Proofs made with earlier versions of this app are not valid on Ethereum.",
+      "To claim it, you need an Ethereum address whose private key you control. Do not use an exchange deposit address or a smart-contract wallet such as a Safe. Paste the proof into the official claim page. It submits your claim to the claim contract, which checks the proof and pays your \$ZIL to your Ethereum address. There is no deadline.",
     ].toList();
     return Scaffold(
       appBar: AppBar(
@@ -43,7 +39,7 @@ class _LandingPageState extends State<LandingPage> {
             InfoCard(
               imageUrl: 'assets/images/zilliqa-full-teal.svg',
               title: 'Legacy Account Migration Notice',
-              subTitle: 'v0.6.1',
+              subTitle: 'v0.7.0',
               paragraphs: paragraphs,
             ),
             const SizedBox(height: 16),

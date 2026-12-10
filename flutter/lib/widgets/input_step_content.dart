@@ -1,6 +1,6 @@
 import 'package:bip39_mnemonic/bip39_mnemonic.dart';
 import 'package:eip55/eip55.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:zkp_recovery_app/models/download_status.dart';
 
 class InputStepContent extends StatelessWidget {
@@ -110,7 +110,7 @@ class InputStepContent extends StatelessWidget {
             enabled: !isComputingProof,
             controller: evmAddressController,
             decoration: const InputDecoration(
-              labelText: 'Your designated EVM Account address',
+              labelText: 'Your Ethereum address (receives your ZIL)',
               hintText: '0x…',
               border: OutlineInputBorder(),
             ),
@@ -147,7 +147,9 @@ class InputStepContent extends StatelessWidget {
             maxLines: 1,
             decoration: InputDecoration(
               labelText: 'Mnemonic-seed',
-              hint: const Text('Mnemonic-seed phrase with spaces between words'),
+              hint: const Text(
+                'Mnemonic-seed phrase with spaces between words',
+              ),
               border: const OutlineInputBorder(),
               suffixIcon: IconButton(
                 icon: Icon(
