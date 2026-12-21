@@ -1,5 +1,5 @@
 # ABOUTME: Production settings: the ZQ2 mainnet RPC.
-# ABOUTME: The escrow address and the response sheet ids come from 1Password through the Secret.
+# ABOUTME: The escrow address and the response sheet ids come from Secret Manager through the Secret (external-secrets.yaml).
 apiVersion: v1
 kind: ConfigMap
 metadata:
